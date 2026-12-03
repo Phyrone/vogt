@@ -86,7 +86,7 @@ importers:
         version: 5.1.2(vitest@5.1.2)
       daisyui:
         specifier: ^5.7.47
-        version: 5.8.2
+        version: 5.8.3
       drizzle-kit:
         specifier: ^0.31.10
         version: 0.31.11
@@ -1588,8 +1588,8 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  daisyui@5.8.2:
-    resolution: {integrity: sha512-InScsDXX0pbfgvWyPQ8iTHV4rNMZdfbMo85KqlQUn62/PCIjwczViw5lbotzoXy/nPrn4qjDMmx/fspuUnjBtA==}
+  daisyui@5.8.3:
+    resolution: {integrity: sha512-BCMsfKOgxxYWt4tYezGkn9VR/4IUqtnPFRSBvBjavI3n8sfk2t0CE1oGk4yQJSsd5x6beT1oGZt/WUvVeEP40g==}
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -3689,7 +3689,7 @@ snapshots:
 
   cssesc@3.0.0: {}
 
-  daisyui@5.8.2: {}
+  daisyui@5.8.3: {}
 
   debug@4.4.3:
     dependencies:
