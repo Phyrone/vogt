@@ -46,8 +46,8 @@ importers:
         specifier: ^2.18.2
         version: 2.29.3(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@inlang/plugin-m-function-matcher':
-        specifier: 2.4.4
-        version: 2.4.4(@typescript-eslint/types@8.74.0)
+        specifier: 2.4.5
+        version: 2.4.5(@typescript-eslint/types@8.74.0)
       '@inlang/plugin-message-format':
         specifier: 4.6.2
         version: 4.6.2
@@ -795,8 +795,8 @@ packages:
       vite:
         optional: true
 
-  '@inlang/plugin-m-function-matcher@2.4.4':
-    resolution: {integrity: sha512-K0I3WxYH0HaWbslWb73Pbsx0c66p77SecFqDjXoFYSbflY9fFP/esikIw+81AaUZTbhHhA9+1iTFAL/p2PUBgA==}
+  '@inlang/plugin-m-function-matcher@2.4.5':
+    resolution: {integrity: sha512-7CsgoaVRDx4d6YHMwcUdAxhRSNqdEfVvK2O9WBEdxX53VhIpZH87dniRN3nQmkNXk7hoQDeAgx47Mn2jVKxkGw==}
 
   '@inlang/plugin-message-format@4.6.2':
     resolution: {integrity: sha512-d91p4wChwXD4HpeDGHThETTcW5HZCLSJiC2i08Su1AQhftvEKX0AYiUHRm5A5/zLVH6c6ulo9OiNMJrpoc6fBg==}
@@ -810,6 +810,10 @@ packages:
 
   '@inlang/sdk@4.3.0':
     resolution: {integrity: sha512-ZPX9nqex9DglvMO9URpY6EtpwzUkTeArHZLcHx03hO+v6jsQPOtKgfki2nbgKEysfhJVMy0JDOAiax9zPZuF4w==}
+    engines: {node: '>=20.0.0'}
+
+  '@inlang/sdk@4.3.1':
+    resolution: {integrity: sha512-l44ZFnTrPXUbrjBKwuFdXtjhm15LarlvDtWG7sHaCkgiAT7Mx3IPbwgPtD+ULFg05nRTbRrfMPyg9UuKbPW11Q==}
     engines: {node: '>=20.0.0'}
 
   '@isaacs/fs-minipass@4.0.1':
@@ -3004,10 +3008,10 @@ snapshots:
       typescript: 6.0.3
       vite: 8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@inlang/plugin-m-function-matcher@2.4.4(@typescript-eslint/types@8.74.0)':
+  '@inlang/plugin-m-function-matcher@2.4.5(@typescript-eslint/types@8.74.0)':
     dependencies:
       '@babel/parser': 7.29.9
-      '@inlang/sdk': 4.3.0
+      '@inlang/sdk': 4.3.1
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
     transitivePeerDependencies:
       - '@typescript-eslint/types'
@@ -3029,6 +3033,13 @@ snapshots:
       uuid: 14.0.3
 
   '@inlang/sdk@4.3.0':
+    dependencies:
+      '@lix-js/sdk': 0.20.1
+      '@sinclair/typebox': 0.31.30
+      kysely: 0.28.17
+      uuid: 14.0.3
+
+  '@inlang/sdk@4.3.1':
     dependencies:
       '@lix-js/sdk': 0.20.1
       '@sinclair/typebox': 0.31.30
