@@ -122,7 +122,7 @@ importers:
         version: 1.10.1
       sv:
         specifier: ^1.1.1
-        version: 1.7.1
+        version: 1.10.0
       svelte:
         specifier: ^5.57.2
         version: 5.60.2(@typescript-eslint/types@8.75.0)
@@ -1137,8 +1137,8 @@ packages:
     resolution: {integrity: sha512-VT3qmUb8pRV2QrZjd8iAmtg8lf4W0TIjZbvXtz5MKei/q96teWZgGJyyidJzOjzZzvdq616eSRVeMYIQChUTAQ==}
     engines: {node: '>= 18.0.0'}
 
-  '@sveltejs/sv-utils@1.1.4':
-    resolution: {integrity: sha512-cso0ZY/Qu1LdJPN8EcKQv3pBkIOfYprSWWLp7AyQ4iLbHYzbqwFakIK+ip/o5w7IIqoSf2qYw7ZgNGu68nHc5g==}
+  '@sveltejs/sv-utils@1.2.1':
+    resolution: {integrity: sha512-cV5qeQgIIkm999T3NfV7J5Ibu6FQmnVSO/mbJ89e1Y3wVWKwlqX5Hd+vDidMhIfKrw3JbcUL5jwdUS+H/3+1jg==}
 
   '@sveltejs/vite-plugin-svelte@7.3.3':
     resolution: {integrity: sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ==}
@@ -2318,8 +2318,8 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  sv@1.7.1:
-    resolution: {integrity: sha512-6+IJhXA/4dZooCB1RxZgXsQ5S+J+++dUzkhlQ1PgUxU14rj2TdVhDjyLO+pU651vU5wFN2hppdrMZaBC+hMZmA==}
+  sv@1.10.0:
+    resolution: {integrity: sha512-P7jRGdeb91ZOTVpsnlFPFYRCyErS7vhxH1dADlCNC/mcaNbFQPlIn4IGhIbB5LAfSB9bshGLpFSDPqlDHXcJMQ==}
     hasBin: true
 
   svelte-check@4.7.9:
@@ -3227,7 +3227,7 @@ snapshots:
 
   '@sveltejs/load-config@0.2.3': {}
 
-  '@sveltejs/sv-utils@1.1.4': {}
+  '@sveltejs/sv-utils@1.2.1': {}
 
   '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
@@ -4267,9 +4267,9 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  sv@1.7.1:
+  sv@1.10.0:
     dependencies:
-      '@sveltejs/sv-utils': 1.1.4
+      '@sveltejs/sv-utils': 1.2.1
 
   svelte-check@4.7.9(picomatch@4.0.7)(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3):
     dependencies:
