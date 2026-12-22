@@ -68,7 +68,7 @@ importers:
         version: 4.3.5(vite@8.4.2(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@tanstack/svelte-virtual':
         specifier: ^3.13.40
-        version: 3.13.60(svelte@5.61.0(@typescript-eslint/types@8.75.0))
+        version: 3.14.0(svelte@5.61.0(@typescript-eslint/types@8.75.0))
       '@tauri-apps/cli':
         specifier: ^2.12.1
         version: 2.13.1
@@ -1236,13 +1236,13 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tanstack/svelte-virtual@3.13.60':
-    resolution: {integrity: sha512-KQe79Oz+PjN2NokmCk3d4C9euHz6GJQY7tyT6bMX7/0rEOC/UBFKJq5gy9PFHchXent+VBdbf/Eei45ZxXx/Bg==}
+  '@tanstack/svelte-virtual@3.14.0':
+    resolution: {integrity: sha512-zb3LCdXRnMhujzk+BctbH28TmqET2Eay24zZaevlN6/9gB21Q8QTw6sSpyELypJQ7PfinR9W4Q185QVLhhxMJg==}
     peerDependencies:
       svelte: ^3.48.0 || ^4.0.0 || ^5.0.0
 
-  '@tanstack/virtual-core@3.20.0':
-    resolution: {integrity: sha512-rCoZM0eKlBOwhpZu9Ai/RRyGV4E8z4IrPRYB4wikodOAm70Ty322FEILocX/ZFC8x4AwUBbD7nC4DSDO0gZ93A==}
+  '@tanstack/virtual-core@3.21.0':
+    resolution: {integrity: sha512-O0MrvjOIoDo3tyRhYiMlIb0h1eOlHvpf6olbS61ZsXUOJXNrujJ+1/1psQa53nDPubfohlpvZ3disn4KyR7Wjg==}
 
   '@tauri-apps/api@2.13.0':
     resolution: {integrity: sha512-O0uLpOZcFxbHMtkSv8sE6WNTuoUu4pOHtKQn0R6GPAFNJaOgaFa+LrR3emw1jRWA9ebVC8PZUS3Q2p881yFNrA==}
@@ -3280,12 +3280,12 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.2(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@tanstack/svelte-virtual@3.13.60(svelte@5.61.0(@typescript-eslint/types@8.75.0))':
+  '@tanstack/svelte-virtual@3.14.0(svelte@5.61.0(@typescript-eslint/types@8.75.0))':
     dependencies:
-      '@tanstack/virtual-core': 3.20.0
+      '@tanstack/virtual-core': 3.21.0
       svelte: 5.61.0(@typescript-eslint/types@8.75.0)
 
-  '@tanstack/virtual-core@3.20.0': {}
+  '@tanstack/virtual-core@3.21.0': {}
 
   '@tauri-apps/api@2.13.0': {}
 
