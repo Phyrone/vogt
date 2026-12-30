@@ -25,7 +25,7 @@ importers:
         version: 2.7.0
       runed:
         specifier: ^0.38.0
-        version: 0.38.0(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(zod@4.6.7)
+        version: 0.38.0(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(zod@4.6.7)
       zod:
         specifier: ^4.6.5
         version: 4.6.7
@@ -56,13 +56,13 @@ importers:
         version: 1.66.1
       '@sveltejs/adapter-static':
         specifier: ^4.0.0
-        version: 4.0.2(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))
+        version: 4.0.2(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))
       '@sveltejs/kit':
         specifier: ^3.0.1
-        version: 3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+        version: 3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
-        version: 7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+        version: 7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@tailwindcss/vite':
         specifier: ^4.3.0
         version: 4.3.5(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -1136,8 +1136,8 @@ packages:
   '@sveltejs/sv-utils@1.3.0':
     resolution: {integrity: sha512-SsENw67By1uLCXh8hmuM/0wjzW3GiVlRMtEqAlmWrYyVWV+v3gA30rTzSMyJlgQbSlHBnSRW+Jarjh0PHnMAcA==}
 
-  '@sveltejs/vite-plugin-svelte@7.3.3':
-    resolution: {integrity: sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ==}
+  '@sveltejs/vite-plugin-svelte@7.4.0':
+    resolution: {integrity: sha512-axdrLTE4UTT2j7DNJpinwn/ltwKsnwCd+16Bpk1QDrECqbnijL9PBxe4yBduXldJ8PmToGsp1lne+7gFMI+O8g==}
     engines: {node: ^20.19 || ^22.12 || >=24}
     peerDependencies:
       svelte: ^5.46.4
@@ -3179,16 +3179,16 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))':
+  '@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))':
     dependencies:
-      '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+      '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
-  '@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
+  '@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.0.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+      '@sveltejs/vite-plugin-svelte': 7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       cookie: 2.0.1
       devalue: 6.0.4
       esm-env: 1.2.2
@@ -3204,7 +3204,7 @@ snapshots:
 
   '@sveltejs/sv-utils@1.3.0': {}
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       obug: 3.0.0
       svelte: 5.63.0(@typescript-eslint/types@8.76.0)
@@ -4189,14 +4189,14 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.5.1
       '@rolldown/binding-win32-x64-msvc': 1.5.1
 
-  runed@0.38.0(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(zod@4.6.7):
+  runed@0.38.0(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(zod@4.6.7):
     dependencies:
       dequal: 2.0.3
       esm-env: 1.2.2
       lz-string: 1.5.0
       svelte: 5.63.0(@typescript-eslint/types@8.76.0)
     optionalDependencies:
-      '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+      '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0(@typescript-eslint/types@8.76.0))(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.5(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       zod: 4.6.7
 
   sade@1.8.1:
